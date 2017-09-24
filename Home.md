@@ -1,1 +1,3 @@
-Welcome to the Java-Fixed-Asset-Management-System wiki!
+Simple Fixed Asset Management System
+
+Developed by: Annie Rose 'Vany' Deloso
